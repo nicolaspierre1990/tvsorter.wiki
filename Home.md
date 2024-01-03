@@ -37,7 +37,7 @@ If the show's name cannot be determined, then checking the files and clicking Se
 
 If the show is determined but the episode name is not shown, it is probable that the episode is not in the database, try updating the database from the TV Shows tab.
 
-## Command Arguments
+## Command Arguments (deprecated)
 
 TVSorter has a command line program, TVSorterCmd. This is useful if you want to run TVSorter as a scheduled task etc.
 
